@@ -8,3 +8,4 @@ export default defineConfig({
     setupFiles: ['./src/testSetup.js'],
   },
 })
+// Configures Vitest test discovery and the browser-like test environment.

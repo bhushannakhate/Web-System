@@ -19,3 +19,4 @@ export default defineConfig([
     },
   },
 ])
+// Defines the ESLint rules and ignored paths for the frontend project.

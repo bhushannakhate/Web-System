@@ -30,3 +30,4 @@ export async function apiRequest(path, user, options = {}) {
   }
   return payload
 }
+// Provides the authenticated HTTP client used to communicate with the backend API.

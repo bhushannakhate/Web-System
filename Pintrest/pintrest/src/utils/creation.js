@@ -39,3 +39,4 @@ export function getCreationSourceLabel(creation) {
   if (creation.sourceImageUrl) return 'Linked source image'
   return 'No source image yet'
 }
+// Contains shared formatting and normalization helpers for creation records.

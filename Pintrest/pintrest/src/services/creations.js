@@ -27,3 +27,4 @@ export async function deleteCreation(creationId, user) {
     method: 'DELETE',
   })
 }
+// Provides frontend operations for listing, reading, and deleting saved creations.

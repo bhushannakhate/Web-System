@@ -73,3 +73,4 @@ export async function uploadSourceImage(file, user) {
 export async function deleteUploadedCreation(creationId, user) {
   await apiRequest(`/creations/${creationId}`, user, { method: 'DELETE' })
 }
+// Validates and uploads source media while managing temporary creation cleanup.

@@ -14,3 +14,4 @@ function AuthShell({ eyebrow = 'AI PHOTO STUDIO', title, description, children }
 }
 
 export default AuthShell
+// Provides the shared layout used by sign-in, registration, and password-recovery pages.

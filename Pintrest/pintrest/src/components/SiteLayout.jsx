@@ -50,3 +50,4 @@ function SiteLayout() {
 }
 
 export default SiteLayout
+// Supplies the shared header, routed page outlet, and footer navigation.

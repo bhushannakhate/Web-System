@@ -46,3 +46,4 @@ function ForgotPasswordPage() {
 }
 
 export default ForgotPasswordPage
+// Provides the form used to request a Firebase password-reset email.

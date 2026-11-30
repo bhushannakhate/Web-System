@@ -27,3 +27,4 @@ function LandingPage() {
 }
 
 export default LandingPage
+// Presents the public landing content and entry points into the studio.

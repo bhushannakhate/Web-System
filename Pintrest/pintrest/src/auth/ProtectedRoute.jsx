@@ -32,3 +32,4 @@ export function PublicOnlyRoute() {
 
   return user ? <Navigate to="/account" replace /> : <Outlet />
 }
+// Restricts authenticated routes and redirects unauthenticated visitors to sign-in.

@@ -30,3 +30,4 @@ function CreationCard({ creation }) {
 }
 
 export default CreationCard
+// Renders one saved creation and its available library actions.
