@@ -111,3 +111,4 @@ function CreationDetailPage() {
 }
 
 export default CreationDetailPage
+// Displays the details and generated result for one saved creation.

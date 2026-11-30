@@ -84,3 +84,4 @@ describe('agent workflow API contracts', () => {
     expect(fetchMock.mock.calls[0][0]).toContain('/creations/creation-id/review')
   })
 })
+// Verifies the agent-workflow service's request and response behavior.

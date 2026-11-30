@@ -1450,3 +1450,4 @@ function PhotoWorkflow() {
 }
 
 export default PhotoWorkflow
+// Implements the three-step photo selection, instruction, and AI editing workflow.

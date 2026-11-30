@@ -177,3 +177,4 @@ function PrivacyPolicyPage() {
 }
 
 export default PrivacyPolicyPage
+// Presents the application's privacy and data-handling policy.

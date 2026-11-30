@@ -58,3 +58,4 @@ function App() {
 }
 
 export default App
+// Defines the application's route tree and global page-view tracking behavior.

@@ -17,3 +17,4 @@ createRoot(document.getElementById('root')).render(
     </AuthProvider>
   </StrictMode>,
 )
+// Boots the React application and mounts it into the page's root element.

@@ -6,3 +6,4 @@ export function useAuth() {
   if (!context) throw new Error('useAuth must be used inside AuthProvider.')
   return context
 }
+// Exposes authentication context values through a reusable React hook.

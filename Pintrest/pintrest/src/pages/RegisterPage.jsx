@@ -69,3 +69,4 @@ function RegisterPage() {
 }
 
 export default RegisterPage
+// Handles account creation and initial Firebase profile setup.

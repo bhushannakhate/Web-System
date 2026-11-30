@@ -69,3 +69,4 @@ function LoginPage() {
 }
 
 export default LoginPage
+// Handles email/password and Google authentication for returning users.

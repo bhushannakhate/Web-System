@@ -16,3 +16,4 @@ const AUTH_ERROR_MESSAGES = {
 export function authErrorMessage(error) {
   return AUTH_ERROR_MESSAGES[error?.code] || 'We could not complete that request. Please try again.'
 }
+// Converts Firebase authentication errors into readable messages for the interface.

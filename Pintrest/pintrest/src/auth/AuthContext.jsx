@@ -69,3 +69,4 @@ export function AuthProvider({ children }) {
     </AuthContext.Provider>
   )
 }
+// Provides Firebase authentication state and actions to React components.

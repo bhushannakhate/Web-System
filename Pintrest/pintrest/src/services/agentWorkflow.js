@@ -121,3 +121,4 @@ export async function reviewCreation(creationId, action, instruction, user) {
   )
   return result.creation
 }
+// Coordinates frontend requests for transcription, agent execution, review, and saving.

@@ -24,3 +24,4 @@ const firebaseApp = firebaseConfigError
     : initializeApp(firebaseConfig)
 
 export const firebaseAuth = firebaseApp ? getAuth(firebaseApp) : null
+// Initializes and exports the Firebase client services used by the frontend.

@@ -91,3 +91,4 @@ export async function deleteGooglePhotosDraft(creationId, user) {
     method: 'DELETE',
   })
 }
+// Encapsulates Google Photos authorization, picker, import, and export requests.

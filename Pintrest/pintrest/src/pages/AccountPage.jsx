@@ -180,3 +180,4 @@ function AccountPage() {
 }
 
 export default AccountPage
+// Displays the signed-in user's profile, filters, and saved creation library.
